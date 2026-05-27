@@ -480,13 +480,12 @@ plt.show()
 
 ## Principais insights
 
-- As categorias `beleza_saude`, `relogios_presentes` e `cama_mesa_banho` foram as principais em faturamento.
-- A categoria `cama_mesa_banho` liderou em volume de vendas, mas não foi a primeira em faturamento, mostrando que quantidade vendida não significa necessariamente maior receita.
-- Categorias como `moveis_escritorio`, `artigos_de_natal` e `seguros_e_servicos` apresentaram os maiores tempos médios de entrega.
+- As categorias `beleza_saude`, `relogios_presentes` e `cama_mesa_banho` concentraram os maiores faturamentos da base analisada.
+- A categoria `cama_mesa_banho` liderou em quantidade de vendas, mas não em faturamento, indicando que volume de pedidos não necessariamente representa maior receita.
+- Categorias como `moveis_escritorio`, `artigos_de_natal` e `seguros_e_servicos` apresentaram maiores tempos médios de entrega, sugerindo possível maior complexidade logística.
 - As categorias `casa_conforto_2`, `moveis_colchao_e_estofado` e `audio` apresentaram os maiores percentuais de atraso.
-- Não foi observada uma relação direta forte entre alto faturamento e maior percentual de atraso.
-- O faturamento e a quantidade de pedidos cresceram de forma consistente entre 2016 e 2018.
-- O crescimento do faturamento parece estar associado ao aumento no volume de pedidos ao longo do tempo.
+- A análise entre faturamento e percentual de atraso não indicou correlação direta forte: categorias com maior faturamento mantiveram percentuais de atraso moderados, enquanto alguns maiores atrasos ocorreram em categorias de menor faturamento.
+- O faturamento e a quantidade de pedidos cresceram de forma consistente entre 2016 e 2018, sugerindo expansão da operação no período analisado.
 
 ---
 
@@ -503,6 +502,15 @@ Este projeto demonstrou um processo completo de análise exploratória de dados,
 - interpretação de resultados para apoio à tomada de decisão.
 
 A análise permite identificar categorias relevantes do ponto de vista financeiro e categorias que apresentam possíveis desafios logísticos, contribuindo para uma visão mais estratégica da operação do e-commerce.
+
+---
+
+## Recomendações de negócio
+
+- Monitorar categorias com alto percentual de atraso, mesmo quando possuem baixo faturamento, para evitar impacto negativo na experiência do cliente.
+- Priorizar melhorias logísticas em categorias que combinam alto faturamento e atraso moderado, pois representam maior impacto financeiro.
+- Investigar categorias com maior tempo médio de entrega para identificar possíveis gargalos relacionados a peso, dimensão, localização dos vendedores ou transporte.
+- Acompanhar sazonalidade de pedidos e faturamento, especialmente nos períodos de maior crescimento observados entre 2017 e 2018.
 
 ---
 
