@@ -480,8 +480,6 @@ plt.show()
 
 ## Principais insights
 
-## Principais insights
-
 - As categorias `beleza_saude`, `relogios_presentes` e `cama_mesa_banho` foram as principais em faturamento.
 - A categoria `cama_mesa_banho` liderou em volume de vendas, mas não foi a primeira em faturamento, mostrando que quantidade vendida não significa necessariamente maior receita.
 - Categorias como `moveis_escritorio`, `artigos_de_natal` e `seguros_e_servicos` apresentaram os maiores tempos médios de entrega.
